@@ -26,7 +26,7 @@ const guests=[{"id": "001", "nombre": "Ensueño Tapasco", "tipo": "Madre del nov
 {"id":"083","nombre":"Jose Luis Galeano","tipo":"Hermano de la congregacion","cupos":2},
 {"id":"084","nombre":"Fernando Vadillo","tipo":"Hermano de la congregacion","cupos":2},
 {"id":"085","nombre":"Edwin Velasco","tipo":"Hermano de la congregacion","cupos":2},
-{"id":"086","nombre":"Carlos Molina","tipo":"Hermano de la congregacion","cupos":2}{"id":"087","nombre":"Paula Renteria","tipo":"Amiga de la novia","cupos":3},
+{"id":"086","nombre":"Carlos Molina","tipo":"Hermano de la congregacion","cupos":2},{"id":"087","nombre":"Paula Renteria","tipo":"Amiga de la novia","cupos":3},
 {"id":"088","nombre":"Camila Lopez","tipo":"Amiga de la novia","cupos":2}];
 const params=new URLSearchParams(location.search); const id=params.get('id')||'001'; const guest=guests.find(g=>g.id===id)||guests[0];
 const target=new Date('2026-09-19T19:00:00-05:00').getTime();
